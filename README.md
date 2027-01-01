@@ -114,6 +114,6 @@ The project is currently in the early stages of development, with a focus on est
 - Multithreaded execution
 - GPU-driven rendering
 - Scalable animation systems
-- Support for large-scale battles involving up to 100,000 visible soldiers
+- Large-scale battles with separate performance targets for simulation and rendering
 
 The project serves as a long-term exploration of engine architecture, scalability and high-performance real-time simulation.
